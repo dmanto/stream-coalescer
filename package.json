@@ -26,7 +26,7 @@
     "dev": "node --watch src/index.ts server -l http://*:3000"
   },
   "dependencies": {
-    "@mojojs/core": "^6.0.0"
+    "@mojojs/core": "^6.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

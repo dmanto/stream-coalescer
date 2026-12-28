@@ -6,7 +6,7 @@ All notable changes to this project will be documented in this file.
 
 ### Changed
 
-- Upgraded `@mojojs/core` to 6.0. Incoming WebSocket messages are now capped at 256 KiB by default (larger ones close the connection with status `1009`).
+- Upgraded `@mojojs/core` to 6.1. Incoming WebSocket messages are now capped at 256 KiB by default (larger ones close the connection with status `1009`).
 - Minimum Node.js version raised from 22 to 22.19.
 - No build step for development: tests and `pnpm run dev` run `src/*.ts` directly with Node type stripping; `tsc` is only used for type checking (`pnpm check`) and to compile `lib/` on pack/publish.
 - Tests are now written in TypeScript and type-checked along with `src/`; `node --test` picks up `test/*.ts` through its default file patterns.

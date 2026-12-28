@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@mojojs/core':
-        specifier: ^6.0.0
-        version: 6.0.0
+        specifier: ^6.1.0
+        version: 6.1.0
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -116,25 +116,25 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@mojojs/core@6.0.0':
-    resolution: {integrity: sha512-6wd7k8i6toUePvAPwnsmV+B+jWlns01KXE5dUrkIugu2Y0NRLHtkUgwfBWFb3jAIEwHTr2/Q4RWn/QK4ZFtoCQ==}
+  '@mojojs/core@6.1.0':
+    resolution: {integrity: sha512-RSRv3pHGMsLu+vPZgRQdpoo+JLDybrKX9AvFdxAICTe5SDiRUmKqq0T/TkoBEXHtdMlBAmKUgM+jl5kTS6NjYg==}
     engines: {node: '>= 22.19'}
     hasBin: true
 
-  '@mojojs/dom@6.0.0':
-    resolution: {integrity: sha512-02rUTVhoNmMQeF074CLqxAHHEjIpdrxc/Q0mmdcQNe98mvJycIaw2Ze0p2uQlUk/qr45sHHjFupksmuX87rivg==}
+  '@mojojs/dom@6.1.0':
+    resolution: {integrity: sha512-hVNDSZw4v7VvbyQvhPw1wG5EZiZ6wniw1GpEVgmLRORqq2iXu8QsSV+kt9rantz9w1zni0/1nB8RUIBHSPYOCA==}
     engines: {node: '>= 22.19'}
 
-  '@mojojs/path@6.0.0':
-    resolution: {integrity: sha512-whyRvqUcXGyOonQZi3lNsU6YM96Eshy91cBGDXVTImLcjDZEP+gfOL9MeEU1hb8HISIQcpFE+kMJUi8wLHirAw==}
+  '@mojojs/path@6.1.0':
+    resolution: {integrity: sha512-9tRnE1+kMkstnrvXy6XtcHry4a2bZaLBH5aWbLBGqMFrETv6m2MZAiYz+0mvYkINDJbpHvWHHN/ysIZ2m4d8fA==}
     engines: {node: '>= 22.19'}
 
-  '@mojojs/template@6.0.0':
-    resolution: {integrity: sha512-zRybhAQ32Ld2gzAVkP+MPMXEM0MzWb4JYA3k/JJsQSYqcTcKcv5m6rkiSZ/Z+7Sov9GQfOd4/exd8FNc0/qXQw==}
+  '@mojojs/template@6.1.0':
+    resolution: {integrity: sha512-C7aFbpTIC0bnoDU5P4dt9G/9SVLq0akBmOVPrxVzfXyNruAe7OGEzGRlKlU2YWnshN3xB8uhJOxHzbfULbJUUQ==}
     engines: {node: '>= 22.19'}
 
-  '@mojojs/util@6.0.0':
-    resolution: {integrity: sha512-s9Wc32MjwKDpIJBCRRDtWDITMFgVErg7RgGpuf0eMGLawL8DBg++ssb1CLLrwRFd41KOF7g5ZQbbetYXEFs8Zg==}
+  '@mojojs/util@6.1.0':
+    resolution: {integrity: sha512-3NBT98V89OtzvTfBOaxcDLco2r1scnZSfAxUSIyBS2nErA+drEcOzc6piKaF8OOvT4aICf94EzpslBNodf/GIQ==}
     engines: {node: '>= 22.19'}
 
   '@pkgr/core@0.3.6':
@@ -667,12 +667,12 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@mojojs/core@6.0.0':
+  '@mojojs/core@6.1.0':
     dependencies:
-      '@mojojs/dom': 6.0.0
-      '@mojojs/path': 6.0.0
-      '@mojojs/template': 6.0.0
-      '@mojojs/util': 6.0.0
+      '@mojojs/dom': 6.1.0
+      '@mojojs/path': 6.1.0
+      '@mojojs/template': 6.1.0
+      '@mojojs/util': 6.1.0
       ajv: 8.20.0
       busboy: 1.6.0
       js-yaml: 5.4.2
@@ -683,19 +683,19 @@ snapshots:
       - bufferutil
       - utf-8-validate
 
-  '@mojojs/dom@6.0.0':
+  '@mojojs/dom@6.1.0':
     dependencies:
-      '@mojojs/util': 6.0.0
+      '@mojojs/util': 6.1.0
 
-  '@mojojs/path@6.0.0':
+  '@mojojs/path@6.1.0':
     dependencies:
       stack-utils: 2.0.6
 
-  '@mojojs/template@6.0.0':
+  '@mojojs/template@6.1.0':
     dependencies:
-      '@mojojs/util': 6.0.0
+      '@mojojs/util': 6.1.0
 
-  '@mojojs/util@6.0.0': {}
+  '@mojojs/util@6.1.0': {}
 
   '@pkgr/core@0.3.6': {}
 
