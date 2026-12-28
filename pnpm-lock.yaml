@@ -9,8 +9,8 @@ importers:
   .:
     dependencies:
       '@mojojs/core':
-        specifier: ^2.0.0
-        version: 2.0.0
+        specifier: ^6.0.0
+        version: 6.0.0
     devDependencies:
       '@eslint/js':
         specifier: ^10.0.1
@@ -116,26 +116,26 @@ packages:
   '@keyv/serialize@1.1.1':
     resolution: {integrity: sha512-dXn3FZhPv0US+7dtJsIi2R+c7qWYiReoEh5zUntWCf4oSpMNib8FDhSoed6m3QyZdx5hK7iLFkYk3rNxwt8vTA==}
 
-  '@mojojs/core@2.0.0':
-    resolution: {integrity: sha512-hGRaDuPsrGv9dfkolEKqO4995tt1Z15TLOQxBNWkXG8/PSJmMFeFKRHScf6wfZ3brpEMQ5Q8nr71oROZJ3SIww==}
-    engines: {node: '>= 22.18'}
+  '@mojojs/core@6.0.0':
+    resolution: {integrity: sha512-6wd7k8i6toUePvAPwnsmV+B+jWlns01KXE5dUrkIugu2Y0NRLHtkUgwfBWFb3jAIEwHTr2/Q4RWn/QK4ZFtoCQ==}
+    engines: {node: '>= 22.19'}
     hasBin: true
 
-  '@mojojs/dom@3.0.0':
-    resolution: {integrity: sha512-JRBXyqtlKiBwARDVr5dxedFV2ukGbHnMDzj7xLOtOcWO8rufXwRzyWJT5qhOEvtI+NlWd+XIpZHemDEetK3/iw==}
-    engines: {node: '>= 20'}
+  '@mojojs/dom@6.0.0':
+    resolution: {integrity: sha512-02rUTVhoNmMQeF074CLqxAHHEjIpdrxc/Q0mmdcQNe98mvJycIaw2Ze0p2uQlUk/qr45sHHjFupksmuX87rivg==}
+    engines: {node: '>= 22.19'}
 
-  '@mojojs/path@1.7.0':
-    resolution: {integrity: sha512-ZcVQaRb42cf1EFqo9Kbno4jGgu2kzQmqktD9zskl2+gtPmMv5uKNUOt1IyB5kPo6Qts3x2FYYf06FuSwmo/kxg==}
-    engines: {node: '>= 18'}
+  '@mojojs/path@6.0.0':
+    resolution: {integrity: sha512-whyRvqUcXGyOonQZi3lNsU6YM96Eshy91cBGDXVTImLcjDZEP+gfOL9MeEU1hb8HISIQcpFE+kMJUi8wLHirAw==}
+    engines: {node: '>= 22.19'}
 
-  '@mojojs/template@2.2.7':
-    resolution: {integrity: sha512-qJx+ckTkIybHHEpi6QKkLxV5oRQD0Vsgf47eYG9RY0V/9/+3WEXqkQBMHfw78w2fozackwa9ksQ1WVFtj7g2Og==}
-    engines: {node: '>= 18'}
+  '@mojojs/template@6.0.0':
+    resolution: {integrity: sha512-zRybhAQ32Ld2gzAVkP+MPMXEM0MzWb4JYA3k/JJsQSYqcTcKcv5m6rkiSZ/Z+7Sov9GQfOd4/exd8FNc0/qXQw==}
+    engines: {node: '>= 22.19'}
 
-  '@mojojs/util@1.6.7':
-    resolution: {integrity: sha512-MqFOrBqA678ZlHXTsuWRA1tet4Y+XLW8IKTYcxwESqtNqBuclqDYFAow45GvoDnvFw1RR+uFNLJWhVJ3ZlkVog==}
-    engines: {node: '>= 18'}
+  '@mojojs/util@6.0.0':
+    resolution: {integrity: sha512-s9Wc32MjwKDpIJBCRRDtWDITMFgVErg7RgGpuf0eMGLawL8DBg++ssb1CLLrwRFd41KOF7g5ZQbbetYXEFs8Zg==}
+    engines: {node: '>= 22.19'}
 
   '@pkgr/core@0.3.6':
     resolution: {integrity: sha512-SEeaJLb3qBNF/OaXnaR1NmmBbFYk1zC0ZH/52fATcRPLFg/p791YrcyFFy44Bo9sLaGuSuLp5Q6axbb/O+v/RA==}
@@ -152,12 +152,6 @@ packages:
 
   '@types/node@26.6.2':
     resolution: {integrity: sha512-X1P21scMv4zGKLYqjdGjaKa7COa0RKVYYZZN/NfvLQ1JegxFhdhpZG/Lyn8AXx6CDUavKAd11v6BvfpkDByK8g==}
-
-  '@types/stack-utils@2.0.3':
-    resolution: {integrity: sha512-9aEbYZ3TbYMznPdcdr3SmIrLXwC/AKZXQeCf9Pgao5CKb8CyHuEX5jzWPTkvregvhRJHcpRO6BFoGW9ycaOkYw==}
-
-  '@types/ws@8.18.2':
-    resolution: {integrity: sha512-67MQl+fpWKVTT1NYdnmo3U4sc/xPo/zQBncVnI74qmQa0z/b+1g6iYqNmGCPbxO+zz2aklb08a0oHfegiVd0/w==}
 
   '@typescript-eslint/eslint-plugin@8.70.1':
     resolution: {integrity: sha512-nDNrUQ/4ruSNYbu749TRY7cfrzPtoLHEXSNBI8aaNY32LlZCajixqRf3FqcKC4p5Cam4VOHYx/t+i5+nKXvrqA==}
@@ -538,13 +532,14 @@ packages:
 
   tldts-core@7.4.20:
     resolution: {integrity: sha512-C630TWXZCZmLq0F2bW4QqwnaaxCQ/svpAqvJwnC4JvgEM5ohhBnGsEzTLSOXcN+xjz+kEaHS5uoWIw2klnqd0A==}
+    deprecated: Partial release, see https://github.com/remusao/tldts/issues/2735. Use >=7.4.22.
 
   tldts@7.4.19:
     resolution: {integrity: sha512-48dH6aSpQnpbzDUc4vIQZ1VjB8tkK+e8c1yx05/SZK+rkssgjEOlxDd/yU8/a4vGYQ9vRgJr9dwMq9TJ0b3X2Q==}
     hasBin: true
 
-  tough-cookie@6.1.0:
-    resolution: {integrity: sha512-FTxc8u8Kl2tz0Lat1u8ksvcy8bwHRyEMawwTWybo51JqaC6O7SvfuhAKg+Ld6VqyIe2QRJBzY9HA7y2WyFRT2w==}
+  tough-cookie@6.1.1:
+    resolution: {integrity: sha512-rc1lW5ADTz0l5vDXcz/9SU9ud2n5c3eNyDHOaQjf1Qxiu6F4s/DcyCDRsRQ1E2jrgxrS9ig3WhK50nZtuoQ0Dw==}
     engines: {node: '>=16'}
 
   ts-api-utils@2.5.0:
@@ -584,8 +579,8 @@ packages:
     resolution: {integrity: sha512-BN22B5eaMMI9UMtjrGd5g5eCYPpCPDUy0FJXbYsaT5zYxjFOckS53SQDE3pWkVoWpHXVb3BrYcEN4Twa55B5cA==}
     engines: {node: '>=0.10.0'}
 
-  ws@8.22.1:
-    resolution: {integrity: sha512-oyL6OPYme/CmiFvNuGzeoxCJ4nOrZE2O1FwM9MWM1AsGri6nLXB2pg+lNA8aLeXMSav0J6eIVS1j6vUPzUtK9g==}
+  ws@8.23.4:
+    resolution: {integrity: sha512-fCvBW950sCPQdxt9hnxMvBNfEuoVX+yoX47AfFV1lrNkH2UVa51ek9M44MbNYqJ8yL6akB3JNdzSYGjeDv3DMw==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -672,38 +667,35 @@ snapshots:
 
   '@keyv/serialize@1.1.1': {}
 
-  '@mojojs/core@2.0.0':
+  '@mojojs/core@6.0.0':
     dependencies:
-      '@mojojs/dom': 3.0.0
-      '@mojojs/path': 1.7.0
-      '@mojojs/template': 2.2.7
-      '@mojojs/util': 1.6.7
-      '@types/stack-utils': 2.0.3
-      '@types/ws': 8.18.2
+      '@mojojs/dom': 6.0.0
+      '@mojojs/path': 6.0.0
+      '@mojojs/template': 6.0.0
+      '@mojojs/util': 6.0.0
       ajv: 8.20.0
       busboy: 1.6.0
       js-yaml: 5.4.2
       mime-types: 3.0.2
-      stack-utils: 2.0.6
-      tough-cookie: 6.1.0
-      ws: 8.22.1
+      tough-cookie: 6.1.1
+      ws: 8.23.4
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
 
-  '@mojojs/dom@3.0.0':
+  '@mojojs/dom@6.0.0':
     dependencies:
-      '@mojojs/util': 1.6.7
+      '@mojojs/util': 6.0.0
 
-  '@mojojs/path@1.7.0':
+  '@mojojs/path@6.0.0':
     dependencies:
       stack-utils: 2.0.6
 
-  '@mojojs/template@2.2.7':
+  '@mojojs/template@6.0.0':
     dependencies:
-      '@mojojs/util': 1.6.7
+      '@mojojs/util': 6.0.0
 
-  '@mojojs/util@1.6.7': {}
+  '@mojojs/util@6.0.0': {}
 
   '@pkgr/core@0.3.6': {}
 
@@ -716,12 +708,6 @@ snapshots:
   '@types/node@26.6.2':
     dependencies:
       undici-types: 8.9.0
-
-  '@types/stack-utils@2.0.3': {}
-
-  '@types/ws@8.18.2':
-    dependencies:
-      '@types/node': 26.6.2
 
   '@typescript-eslint/eslint-plugin@8.70.1(@typescript-eslint/parser@8.70.1(eslint@10.11.0)(typescript@6.0.3))(eslint@10.11.0)(typescript@6.0.3)':
     dependencies:
@@ -1111,7 +1097,7 @@ snapshots:
     dependencies:
       tldts-core: 7.4.20
 
-  tough-cookie@6.1.0:
+  tough-cookie@6.1.1:
     dependencies:
       tldts: 7.4.19
 
@@ -1148,6 +1134,6 @@ snapshots:
 
   word-wrap@1.2.5: {}
 
-  ws@8.22.1: {}
+  ws@8.23.4: {}
 
   yocto-queue@0.1.0: {}
