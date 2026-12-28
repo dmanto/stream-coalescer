@@ -2,6 +2,9 @@
 
 An in-flight coalescing cache for **streamed** responses. Point several concurrent requests at the same resource and only the first one actually does the work — everyone else piggybacks on it live, catches up on what already streamed, and gets told when it's done.
 
+> [!WARNING]
+> **Experimental.** The wire protocol and configuration may change in any release without a deprecation period. Pin an exact version if you depend on it.
+
 ## The gap this fills
 
 Request coalescing (a.k.a. singleflight, collapsed forwarding, dogpile prevention) is a solved problem — for atomic responses. Varnish does it by default. nginx has `proxy_cache_lock`. Go has `singleflight`. And pub/sub brokers (Centrifugo, Mercure, Pushpin) solve fan-out with catch-up for already-decided, already-published data.
@@ -92,7 +95,7 @@ pnpm run dev  # --watch, port 3000
 
 Node runs the TypeScript sources directly via type stripping, so `src/` must stick to erasable syntax (no enums, namespaces or parameter properties; `tsc` enforces this). `lib/` is only compiled when packing/publishing, since Node won't strip types inside `node_modules`.
 
-Node >= 22.18, pnpm. See `CHANGELOG.md` for release notes.
+Node >= 22.19, pnpm. See `CHANGELOG.md` for release notes.
 
 ## Security note
 
