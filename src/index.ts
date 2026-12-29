@@ -4,7 +4,9 @@ import StreamResources, {type StreamResourcesOptions} from './models/stream-reso
 
 export const app: ReturnType<typeof mojo> = mojo();
 
-app.plugin(jsonConfigPlugin); // reads config.json (or config.<mode>.json) from app.home, if present
+// config.json (or config.<mode>.json) from the working directory, if present; the default would be app.home,
+// which is inside node_modules once installed
+app.plugin(jsonConfigPlugin, {file: `${process.cwd()}/config.json`});
 
 app.models.streamResources = new StreamResources(app.config as StreamResourcesOptions);
 

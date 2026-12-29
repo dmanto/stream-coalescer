@@ -11,6 +11,10 @@ All notable changes to this project will be documented in this file.
 - No build step for development: tests and `pnpm run dev` run `src/*.ts` directly with Node type stripping; `tsc` is only used for type checking (`pnpm check`) and to compile `lib/` on pack/publish.
 - Tests are now written in TypeScript and type-checked along with `src/`; `node --test` picks up `test/*.ts` through its default file patterns.
 
+### Fixed
+
+- `config.json` is now read from the working directory, as documented. An installed `stream-coalescer` looked for it inside `node_modules`, so it always ran with the default timers.
+
 ## [0.2.0] - 2026-09-23
 
 ### Added
