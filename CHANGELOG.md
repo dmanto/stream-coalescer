@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [0.3.1] - 2026-12-30
+
+### Fixed
+
+- The `stream-coalescer` command now starts when installed with npm. It exited silently without starting the server, because npm runs it through a symlink.
+
 ## [0.3.0] - 2026-12-30
 
 ### Changed
