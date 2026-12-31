@@ -51,6 +51,21 @@ After that, any connection may send data — it gets echoed to every attached co
 
 A resource that ends in **error never lingers** — it's torn down immediately so the next request gets a clean retry, not a cached failure.
 
+### Using several servers
+
+Coalescing only works if all clients interested in a key connect to the same server. With several servers, each client can keep a list of the available ones and pick one from the key with a deterministic algorithm, for example rendezvous hashing. Clients with the same list then always agree, without talking to each other. Choosing servers, polling them and handling failed connections is up to the client; this service only tells it whether a server is available.
+
+`GET /status` returns:
+
+- `200` with `{"status": "ok"}`
+- `503` with `{"status": "unavailable", "msg": "..."}`, where `msg` is the reason
+
+The intended use is to request it from every server periodically, and keep only those that answer `200` in the list. Lists can differ for a moment after a change, and the same query may then run on two servers. That only costs a repeated query.
+
+The status is only informative: WebSocket connections work the same either way, so streams in progress are not affected.
+
+**Why it can depend on a file.** If the process is down there is no answer, and that is enough to take the server out of the list. The [`readyFile` and `readyPattern`](#server-status) settings are for the other case: the server works, but you want clients to stop choosing it, for example before maintenance. Load balancers often solve this with a health check that looks for a specific text in a small static file, which an operator edits to take the server out. With `readyFile` pointing at that same file, one change applies to both the load balancer and the clients of this service, with no restart.
+
 ## Quickstart
 
 ```sh
@@ -78,6 +93,20 @@ Three timers, each with a sane default, overridable via `config.json` in the wor
 - **`maxAgeMs`** — how long a *successfully completed* resource stays cached for piggybackers after the last connection leaves. Anchored at resource creation, not renewed by traffic. An errored resource ignores this entirely and is destroyed right away.
 - **`endMaxTimeMs`** — the resource-wide ceiling on how long a stream may stay unfinished before it's force-errored (`END_TIMEOUT`) for everyone attached.
 - **`connectionMaxDurationMs`** — a per-connection ceiling; only that one connection gets closed if it's exceeded, not the whole resource.
+
+### Server status
+
+Two optional settings decide what `GET /status` returns (see [Using several servers](#using-several-servers) for the reasons). Without them, it always returns `200`.
+
+```json
+{
+  "readyFile": "/var/www/public/health.txt",
+  "readyPattern": "Service active"
+}
+```
+
+- **`readyFile`** — the server is available only if this file exists and can be read. A relative path starts from the working directory. It's read on every request, so changes need no restart.
+- **`readyPattern`** — a regular expression that the file contents must also match. It's case-sensitive, and `^` and `$` match the start and end of the whole file. An invalid one, or one without `readyFile`, stops the server at startup.
 
 ## A concrete use case: coalescing LLM completions
 

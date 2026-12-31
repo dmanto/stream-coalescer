@@ -2,6 +2,12 @@
 
 All notable changes to this project will be documented in this file.
 
+## [Unreleased]
+
+### Added
+
+- `GET /status` tells clients that use several servers whether this one is available (`200` or `503`). It can depend on a file and its contents, with the new `readyFile` and `readyPattern` config options. WebSocket connections are not affected.
+
 ## [0.3.1] - 2026-12-30
 
 ### Fixed
