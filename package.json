@@ -27,7 +27,7 @@
     "prepack": "node -e \"fs.rmSync('lib',{recursive:true,force:true})\" && pnpm build",
     "test": "node --test --experimental-test-coverage",
     "lint": "eslint .",
-    "lint:fix": "pnpm lint -- --fix",
+    "lint:fix": "eslint . --fix",
     "dev": "node --watch src/index.ts server -l http://*:3000"
   },
   "dependencies": {
