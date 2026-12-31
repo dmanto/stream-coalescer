@@ -18,12 +18,11 @@ Connect to `ws(s)://<service>/v0/<resource-key>`. The **first** connection for a
 ```
 ws1 -> connect /v0/report-42        ws1 <- {"order":1,"data":[]}
 ws1 -> {"chunk":"row 1"}            ws1 <- {"data":[{"chunk":"row 1"}]}
-                                     ws2 -> connect /v0/report-42
-                                     ws2 <- {"order":2,"data":[{"chunk":"row 1"}]}
+ws2 -> connect /v0/report-42        ws2 <- {"order":2,"data":[{"chunk":"row 1"}]}
 ws1 -> {"chunk":"row 2"}            ws1 <- {"data":[{"chunk":"row 2"}]}
-                                     ws2 <- {"data":[{"chunk":"row 2"}]}
+                                    ws2 <- {"data":[{"chunk":"row 2"}]}
 ws1 -> {"end":true}                 ws1 <- {"end":true}  (closes)
-                                     ws2 <- {"end":true}  (closes)
+                                    ws2 <- {"end":true}  (closes)
 
 ws3 -> connect /v0/report-42        ws3 <- {"order":3,"data":[{"chunk":"row 1"},{"chunk":"row 2"}],"end":true}  (closes)
 ```
