@@ -1,6 +1,6 @@
 {
   "name": "stream-coalescer",
-  "version": "0.3.1",
+  "version": "0.4.0",
   "description": "In-flight coalescing cache microservice for streamed service responses",
   "license": "MIT",
   "repository": {
